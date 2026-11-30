@@ -18,6 +18,6 @@ First release.
 - Road collision also in processes without rendering (dedicated server): the segment meshes bend the cooked complex collision when the mesh has no render data.
 - Characters can stand on the road in multiplayer: the segment meshes are net addressable movement bases, so Character Movement corrections arrive on the client.
 - Iris replication supported (opt-in in the project, see Manual section 10).
-- Demo map `L_EndlessRoad_Demo` with steerer and runner pawns.
+- Demo map `L_EndlessRoad_Demo` with steerer and runner pawns, a low-poly runner figure and a procedural ground (demo blueprints in `Demo/Blueprints`).
 - Blueprint API with categories and tooltips.
 - Tested with Unreal Engine 5.5, 5.7 and 5.8 (Win64). 5.6 is not tested.

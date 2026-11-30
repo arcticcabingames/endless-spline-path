@@ -215,6 +215,9 @@ this adds about 2.5 KB/s client to server.
 ## 9. Demo map
 
 Open `/EndlessRoad/Demo/L_EndlessRoad_Demo`. The first player to join steers the road, everyone else is a runner.
+The map uses `BP_EndlessRoadDemoGameMode` (folder `Demo/Blueprints`), which points to `BP_EndlessRoadDemoRunner` (the
+low-poly runner figure; it bobs and leans while running, visual only) and `BP_EndlessRoadDemoGround` (procedural ground
+material). Swap the mesh or material in these blueprints to restyle the demo; the C++ classes stay the same.
 
 | Role | Controls |
 |---|---|
@@ -239,7 +242,9 @@ Console variables of the demo:
 | `er.Demo.MaxPoints N` | Overrides `MaxPoints` (long roads, late-join tests). |
 | `er.Debug 1` | Log lines `ER_BLOCK`, `ER_DEPTH`, `ER_READY` … for diagnosis. |
 | `er.Demo.ShotAfter s` | Takes a screenshot after *s* seconds at a fixed 1920x1080. Not for timing tests. |
+| `er.Demo.ShotAtDistance d` | Takes the screenshot once the local road has travelled *d* uu: server and client shoot the same road state. |
 | `er.Demo.QuitAfter s` | Quits after *s* seconds. |
+| `er.Demo.CamPitch p`, `er.Demo.CamYaw y`, `er.Demo.CamArm d`, `er.Demo.CamBack b` | Overview camera for screenshots, local and live: pitch in degrees (-89 = top-down), yaw in degrees (180 = look back along the road), distance in uu, aim point *b* uu behind the head. 0 = default (-60, 0, 2500, at the head). With `CamArm` > 0 a runner uses the same camera instead of its follow camera. |
 
 ## 10. Iris
 
